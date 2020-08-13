@@ -1,6 +1,6 @@
 # Introduction
 
-This is another step by step guide about how to bring Clojure on Windows. This one is going to be slightly different as I want to take a detour around WSL (more specifically WSL2), and use Windows platform natively without any kind of virtualization needed.
+This is [another](https://www.notion.so/Beginner-Clojure-Environment-Setup-Windows-36f70c16b9a7420da3cd797a3eb712fa#7761c7608a04449a987e60f9626d5f3f) step by step guide about how to bring Clojure on Windows. This one is going to be slightly different as I want to take a detour around WSL (more specifically WSL2), and use Windows platform natively without any kind of virtualization needed.
 
 There at least two issues with WSL2 and why I think Clojure is a good fit to sit directly on the Windows platform. 
 
