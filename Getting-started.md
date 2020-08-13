@@ -48,6 +48,7 @@ By adding the “java” bucket, you get access to a bunch of packaged JDKs, inc
 By adding the “scoop-clojure” bucket, you unlock access to Clojure. In addition there are also community driven tools in this bucket that can help you develop software using Clojure. This step is of course mandatory.
 
 ## Java
+
 If you don’t have appropriate JDK installed on your machine, scoop can serve one for you. Clojure requires at least JDK 8. I personally recommend installing JDK 11 which is a long term support release. 
 
 ```sh
@@ -56,6 +57,7 @@ scoop install adoptopenjdk-lts-hotspot
 Now you’re equipped with JDK and you reached the tip point of this tutorial, Clojure itself.
 
 ## Clojure
+
 To install Clojure, simply run:
 
 ```sh
@@ -104,7 +106,7 @@ VSCode is popular these days and it’s available with scoop too. Just this comm
 scoop install vscode
 ```
 
-Calva needs to be installed from the editor. 
+Calva needs to be installed from the editor. Check a really great ["Please, jack-in!"](https://clojureverse.org/t/the-calva-journey-continues-please-jack-in/4335) post from the author of the extension.
 
 ### Atom
 
@@ -114,7 +116,7 @@ Atom is another great option.
 scoop install atom
 ```
 
-Also you need to setup Chlorine extension from inside Atom.
+Also you need to setup Chlorine extension from inside Atom. There is [a good starting point available](https://clojureverse.org/t/atom-editor-setup-for-clojure-script-development-in-2020/5045).
 
 You can improve your user experience beyond with some goodies.
 
