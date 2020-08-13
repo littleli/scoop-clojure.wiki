@@ -24,7 +24,7 @@ Execute these commands one by one:
 
 ```sh
 iwr -useb get.scoop.sh | iex
-Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
 ```
 
 Set-ExecutionPolicy command may expect confirmation from you. Please say "y" for yes or "a" for "Yes to all".
