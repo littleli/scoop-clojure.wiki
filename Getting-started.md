@@ -27,8 +27,6 @@ iwr -useb get.scoop.sh | iex
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
 ```
 
-Set-ExecutionPolicy command may expect confirmation from you. Please say "y" for yes or "a" for "Yes to all".
-
 Now scoop command-line tool is available and I highly recommend installing your first packages like git, 7zip and curl:
 
 ```sh
