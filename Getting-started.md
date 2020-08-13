@@ -124,7 +124,7 @@ You can improve your user experience beyond with some goodies.
 
 ### Windows Terminal
 
-To get the most out of your REPL in Clojure I highly recommend to install Windows Terminal. It's a relatively new project from Microsoft which significantly improves user experience in the command-line. Terminal support control sequences quite well and I can only recommend it.
+To get the most out of your REPL in Clojure I highly recommend installing Windows Terminal. It's a relatively new project from Microsoft which significantly improves user's command-line experience.
 
 ```sh
 scoop install windows-terminal
