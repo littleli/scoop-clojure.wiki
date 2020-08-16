@@ -145,3 +145,7 @@ This utility improves a bit your Powershell prompt, for example, it shows you a 
 ```sh
 scoop install pshazz
 ```
+
+# The Final Words
+
+This article is basically a step by step guide, but there is a very simple idea behind the "scoop-clojure" project. It’s the idea that user experience matter, and developers are users too. I hope it helps people of different backgrounds and experiences not just start easier and faster with Clojure but also take advantage of the ever-growing software repository that Scoop offers.
