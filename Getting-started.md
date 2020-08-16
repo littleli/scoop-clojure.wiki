@@ -15,7 +15,7 @@ There is another non-technical reason, and it’s that you like your Windows env
 
 In this tutorial, I’m going to use the Scoop installer. It’s a command-line installer for Windows which contains a huge collection of useful software and makes it easily accessible through command-line. With just a few commands you can have popular software installed and actually Clojure is not an exception. 
 
-It means that we’ll be using "Windows PowerShell", so make sure you always have one open where you could issue commands as you go through the tutorial.
+We’ll be using "Windows PowerShell", so make sure you always have one open where you could issue commands as you go through the tutorial.
 
 ## Scoop
 Installing Scoop is our initial step. Visit https://scoop.sh with your web browser, where you can check the video tutorial to understand more. But there are truly just these steps that are needed in order to continue.
