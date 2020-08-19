@@ -1,11 +1,11 @@
 # Introduction
 
-This is [another](https://www.notion.so/Beginner-Clojure-Environment-Setup-Windows-36f70c16b9a7420da3cd797a3eb712fa#7761c7608a04449a987e60f9626d5f3f) step by step guide about how to bring Clojure on Windows. This one is going to be slightly different as I want to take a detour around WSL (more specifically WSL2) and use the Windows platform natively without any kind of virtualization needed.
+This is [another](https://www.notion.so/Beginner-Clojure-Environment-Setup-Windows-36f70c16b9a7420da3cd797a3eb712fa#7761c7608a04449a987e60f9626d5f3f) step by step guide about how to bring Clojure to Windows. This one is going to be slightly different as I want to take a detour around WSL (more specifically WSL2) and use the Windows platform natively without any kind of virtualization needed.
 
 There at least two issues with WSL2 and why I think Clojure is a good fit to sit directly on the Windows platform. 
 
 1. WSL2 is only available on Windows 10, version 2004, Build 19041, and newer. If you don’t have access to it, it’s a dead end.
-2. WSL2 uses Hyper-V under the hood, and there can be only one hypervisor running on your Windows machine. This is relevant for you if you have to run other virtualization software like Oracle VirtualBox or so. Hyper-V holds exclusive control over your environment and it’s highly likely you won’t be able to proceed.
+2. WSL2 uses Hyper-V under the hood, and there can be only one hypervisor running on your Windows machine. This is relevant for you if you have to run other virtualization software like Oracle VirtualBox. Hyper-V holds exclusive control over your environment and it’s highly likely you won’t be able to proceed.
 
 For further details, there is a [FAQ section](https://docs.microsoft.com/en-us/windows/wsl/wsl2-faq) on the WSL2 site. 
 
@@ -13,9 +13,9 @@ There is another non-technical reason, and it’s that you like your Windows env
 
 # Installation
 
-In this tutorial, I’m going to use the Scoop installer. It’s a command-line installer for Windows which contains a huge collection of useful software and makes it easily accessible through command-line. With just a few commands you can have popular software installed and actually Clojure is not an exception. 
+In this tutorial, I’m going to use the Scoop installer. It’s a command-line installer for Windows which contains a huge collection of useful software and makes it easily accessible through the command-line. With just a few commands you can have popular software installed and actually Clojure is not an exception. 
 
-We’ll be using "Windows PowerShell", so make sure you always have one open where you could issue commands as you go through the tutorial.
+We’ll be using "Windows PowerShell", so make sure you always have one open where you can issue commands as you go through the tutorial.
 
 ## Scoop
 Installing Scoop is our initial step. Visit https://scoop.sh with your web browser, where you can check the video tutorial to understand more. But there are truly just these steps that are needed in order to continue.
@@ -33,7 +33,7 @@ Now scoop command-line tool is available and I highly recommend installing your 
 scoop install git 7zip curl
 ```
 
-Scoop software repositories are called buckets and you’ve to add the following buckets to enable access to Clojure and other goodies. In PowerShell Command Prompt issue these commands:
+Scoop software repositories are called buckets and you have to add the following buckets to enable access to Clojure and other goodies. In PowerShell Command Prompt issue these commands:
 
 ```sh
 scoop bucket add extras
@@ -54,7 +54,7 @@ If you don’t have appropriate JDK installed on your machine, Scoop can serve o
 ```sh
 scoop install adoptopenjdk-lts-hotspot
 ```
-Now you’re equipped with JDK and you reached the tip point of this tutorial, Clojure itself.
+Now you’re equipped with JDK and you reached the tipping point of this tutorial, Clojure itself.
 
 ## Clojure
 
@@ -64,13 +64,13 @@ To install Clojure, simply run:
 scoop install clojure
 ```
 
-Once installed you can check if you’re able to run
+Once installed you can check if you’re able to run it
 
 ```sh
 clj -?
 ```
 
-If there is no error in the terminal, just the output from the command there is a reason to celebrate!
+If there is no error in the terminal, just the output from the command, there is a reason to celebrate!
 
 But it’s not over yet. There is still more ahead in order to be efficient with Clojure.
 
@@ -148,4 +148,4 @@ scoop install pshazz
 
 # The Final Words
 
-This article is basically a step by step guide, but there is a very simple idea behind the "scoop-clojure" project. It’s the idea that user experience matter, and developers are users too. I hope it helps people of different backgrounds and experiences not just start easier and faster with Clojure but also take advantage of the ever-growing software repository that Scoop offers.
+This article is basically a step by step guide, but there is a very simple idea behind the "scoop-clojure" project. It’s the idea that user experience matters, and developers are users too. I hope it helps people of different backgrounds and experiences not just start easier and faster with Clojure but also take advantage of the ever-growing software repository that Scoop offers.
