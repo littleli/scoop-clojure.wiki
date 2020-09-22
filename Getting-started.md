@@ -4,7 +4,7 @@ This is [another](https://www.notion.so/Beginner-Clojure-Environment-Setup-Windo
 
 There at least two issues with WSL2 and why I think Clojure is a good fit to sit directly on the Windows platform. 
 
-1. WSL2 is only available on Windows 10, version 2004, Build 19041, and newer. If you don’t have access to it, it’s a dead end.
+1. [WSL2 is only available since Windows 10, version 1903 and 1909](https://devblogs.microsoft.com/commandline/wsl-2-support-is-coming-to-windows-10-versions-1903-and-1909/). If you don’t have access to it, it’s a dead end.
 2. WSL2 uses Hyper-V under the hood, and there can be only one hypervisor running on your Windows machine. This is relevant for you if you have to run other virtualization software like Oracle VirtualBox. Hyper-V holds exclusive control over your environment and it’s highly likely you won’t be able to proceed.
 
 For further details, there is a [FAQ section](https://docs.microsoft.com/en-us/windows/wsl/wsl2-faq) on the WSL2 site. 
