@@ -25,6 +25,7 @@ Congratulations!
 ```sh
 ~ $ clj
 Clojure 1.10.1
-user=> (def greetings "Hello world!")
-#'user/greetings
+user=> (println "Hello world!")
+Hello world!
+nil
 ```
