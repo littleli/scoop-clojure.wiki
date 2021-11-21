@@ -17,7 +17,7 @@ Run following commands:
 scoop bucket add extras
 scoop bucket add java
 scoop bucket add scoop-clojure https://github.com/littleli/scoop-clojure
-scoop install git 7zip pshazz adoptopenjdk-lts-hotspot clojure leiningen clj-kondo vscode coreutils windows-terminal
+scoop install git 7zip pshazz temurin-lts-jdk clojure leiningen clj-kondo vscode coreutils windows-terminal
 ```
 
 Congratulations!
