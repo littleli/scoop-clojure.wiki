@@ -49,10 +49,10 @@ By adding the “scoop-clojure” bucket, you unlock access to Clojure. In addit
 
 ## Java
 
-If you don’t have appropriate JDK installed on your machine, Scoop can serve one for you. Clojure requires at least JDK 8. I personally recommend installing JDK 11 which is a long term support release. 
+If you don’t have appropriate JDK installed on your machine, Scoop can serve one for you. Clojure requires at least JDK 8. I personally recommend installing JDK long term support release. 
 
 ```sh
-scoop install adoptopenjdk-lts-hotspot
+scoop install temurin-lts-jdk
 ```
 Now you’re equipped with JDK and you reached the tipping point of this tutorial, Clojure itself.
 
