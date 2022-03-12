@@ -117,3 +117,4 @@ java @path1/options @path2/classes
 
 1. [Oracle - java Command-Line Argument Files](https://docs.oracle.com/javase/9/tools/java.htm#JSWOR-GUID-4856361B-8BFD-4964-AE84-121F5F6CF111)
 2. [Gradle plugin to converts classpath JVM arguments into a file-based argument](https://github.com/redocksoft/classpath-to-file-gradle-plugin)
+3. [tools.deps.alpha Wiki - long classpath](https://github.com/clojure/tools.deps.alpha/wiki/clj-on-Windows#long-classpath)
