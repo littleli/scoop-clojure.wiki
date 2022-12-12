@@ -61,7 +61,7 @@ Now you’re equipped with JDK and you reached the tipping point of this tutoria
 To install Clojure, simply run:
 
 ```sh
-scoop install clojure
+scoop install clj-deps
 ```
 
 Once installed you can check if you’re able to run it
@@ -90,15 +90,7 @@ lein version
 
 It should give you back a version of the leiningen tool and Java version.
 
-## Editors
-
-Installing an editor which supports Clojure well is a bit out of scope for this tutorial, but I just want to demonstrate how scoop can help you even with this task.
-
-There are two equally excellent choices.
-1. Visual Studio Code + Calva 
-2. Atom + Chlorine
-
-### Visual Studio Code
+## Visual Studio Code
 
 VSCode is popular these days and it’s available with scoop too. Just this command and you’re good.
 
@@ -107,16 +99,6 @@ scoop install vscode
 ```
 
 Calva needs to be installed from the editor. Check a really great ["Please, jack-in!"](https://clojureverse.org/t/the-calva-journey-continues-please-jack-in/4335) post from the author of the extension.
-
-### Atom
-
-Atom is another great option.
-
-```sh
-scoop install atom
-```
-
-Also, you need to setup the Chlorine extension from inside Atom. There is [a good starting point available](https://clojureverse.org/t/atom-editor-setup-for-clojure-script-development-in-2020/5045).
 
 You can improve your user experience beyond with some goodies.
 
